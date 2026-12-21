@@ -399,6 +399,7 @@
 | [johnlindquist/get-rules](https://github.com/johnlindquist/get-rules) | 27 | TypeScript | Downloads .mdc rule files for Cursor from johnlindquist/rules-for-tool |
 | [armanzeroeight/fastagent-plugins](https://github.com/armanzeroeight/fastagent-plugins) | 26 | - | 🚀 A collection of Claude subagents, skills, rules, guides, and bluepri |
 | [abuhuraira-73/Cursor-Ai-Free](https://github.com/abuhuraira-73/Cursor-Ai-Free) | 26 | - | Unlock unlimited Cursor AI trials on any platform. Scripts and helper  |
+| [ReMynd](https://remyndai.com) | - | - | Local photographic memory for your Mac and your AI agents. |
 
 ---
 
